@@ -33,5 +33,7 @@ print(a[0:4]) #index slicing in which 0 is start means "A" and then Stop with "N
 
  #TypeConversions
 a = 2
-a = str(a)
+a = str(a)  #Isma yani "integer" ko "string" ma convert kiya ha 
 print(type(a))
+
+  
