@@ -36,4 +36,5 @@ a = 2
 a = str(a)  #Isma yani "integer" ko "string" ma convert kiya ha 
 print(type(a))
 
+ #all about basic
   
