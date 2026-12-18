@@ -18,3 +18,5 @@ print(me) #question puchaga "what is your name"
 
 name = input("What is your age")
 print(age)
+
+  #INPUT or Output
