@@ -25,7 +25,7 @@
 # print (num)
 
 # items = ["chai"]
-# more_items = ["pizaa", "cofee"] # ya ik sath multiple items add karega
+# more_items = ["pizaa", "coffee"] # ya ik sath multiple items add karega
 # items.extend(more_items)
 # print (items)
 
@@ -36,14 +36,40 @@
 # print(user)
 
 
-# TASK TO DO
-number = [1,2,3,-2,-3]
-print("positive element are ")
-for i in number:   # isma agar number "0" s greater h to positive
-    if i >=0:
-        print(i)
-print("negative elements are ")
-for i in number: # isma agar number "0" s less ho to negative
-    if i <=0:
-        print(i)
+# # TASK TO DO
+# number = [1,2,3,-2,-3]
+# print("positive element are ")
+# for i in number:   # isma agar number "0" s greater h to positive
+#     if i >=0:
+#         print(i)
+# print("negative elements are ")
+# for i in number: # isma agar number "0" s less ho to negative
+#     if i <=0:
+#         print(i)
 
+product = ["laptop", "car", "mobile"]
+print(product) # upper wala list print karega
+
+product.append("iphone")
+print(product) # append list ka last m new value add krta ha
+
+
+product = ["laptop", "car", "mobile"]
+cars = ["gli", "ferrari"]
+product.extend(cars)  # extend ik y do list ko ik hi list m add krega
+print(product)
+
+
+product = ["laptop", "car", "mobile"]
+product.insert(1,"lcd") 
+print(product) # Insert kisi bhi index par new value add karega
+
+
+product = ["laptop", "car", "mobile"]
+product.remove("car")
+print(product) # Remove kisi bhi item ko remove karega
+
+order = ["pizza", "burger"]
+complete = order.pop(0) # pop ik item ko remove k sath bataya ga kaunsa remove howa ha
+print(order) # ya items pending h 
+print(complete) # y items complete h aur remove howa ha
