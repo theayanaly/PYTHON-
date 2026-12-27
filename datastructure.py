@@ -12,7 +12,7 @@ else:
 
  
 a = ["1,2,4,3,2"] # this is a list and 
-print(a[0:5]) # in this they show 0 to 4 values uing index number
+print(a[0:5]) # in this they show 0 to 4 values using index number
 
 # APPEDND means add item in list
 
@@ -77,3 +77,12 @@ complete = order.pop(0) # pop ik item ko remove k sath bataya ga kaunsa remove h
 print(order) # ya items pending ha
 print(complete) # y items complete h aur remove howa ha
 
+# --------------------
+ # Tuples
+
+# x = (10,20,30)
+# print(2) # isma value fixed rehti h 
+
+x = ("deployment", "deployment", "production", "operations")
+count = x.count("deployment")
+print(count) 
