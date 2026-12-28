@@ -85,4 +85,24 @@ print(complete) # y items complete h aur remove howa ha
 
 x = ("deployment", "deployment", "production", "operations")
 count = x.count("deployment")
-print(count) 
+print(count) # Count batata h koi cheez ktini baar repeat hoyi ha
+
+# ---------------------
+  # Sets
+
+s = {1,2,3,4,5}
+print(s)
+
+a = {1,2,3,4,5}
+b = {6,7,8}
+
+s = a.union(b) # Union sab ko order m print karega
+# s = a|b  y bhi union k method h
+print(s)
+
+a = {1,2,3,4,5}
+b = {6,2,7,8}
+
+s = a.intersection(b) # intersection means same wala
+print(s)
+
