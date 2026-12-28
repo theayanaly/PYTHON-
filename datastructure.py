@@ -102,7 +102,41 @@ print(s)
 
 a = {1,2,3,4,5}
 b = {6,2,7,8}
-
+# s = a & b  y bhi h method intersection ka
 s = a.intersection(b) # intersection means same wala
 print(s)
+
+a = {1,2,3,4,5}
+b = {6,2,7,8}
+
+s = b-a  # y Difference ha
+print(s)
+
+
+# Dictionaries
+# key = value 
+# key change nahi hoti Value hota h
+
+#-----------------------------------------------
+
+# Dictionary banana
+student = {
+    "name": "Ali",
+    "age": 21,
+    "course": "Python"
+}
+
+# Value access karna (Key ke zariye)
+print(student["name"])      # Output: Ali
+print(student.get("age"))   # Output: 21
+
+# Nayi value add ya update karna
+student["age"] = 22         # Update
+student["city"] = "Lahore"  # Add new pair
+
+# Item delete karna
+# student.pop("course")
+
+
+
 
