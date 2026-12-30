@@ -60,3 +60,16 @@ def order_food(callback):
 
 order_food(delivery)
 
+
+
+      # LAMBDA FUNCTION
+
+
+square = lambda x: x * x
+
+print(square(5))   # lamnbda Function
+
+
+add = lambda a, b: a + b
+
+print(add(10, 20)) # isma 2 numbers add honga
