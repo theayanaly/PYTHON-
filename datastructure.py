@@ -133,10 +133,17 @@ print(student.get("age"))   # Output: 21
 # Nayi value add ya update karna
 student["age"] = 22         # Update
 student["city"] = "Lahore"  # Add new pair
-
+del student["age"]  # delete karna
 # Item delete karna
-# student.pop("course")
+student.pop("course")
+
+d = {10:20,20:10}
+d.update({80:68})  # update new value with key
+print(d)
 
 
+d[10] = 70 # update karega
+d[76] = 700  # new create karna 
 
-
+del d[20] # delete karna
+print(d)
