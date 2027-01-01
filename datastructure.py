@@ -164,10 +164,23 @@ for i in d2:
 print(d1)
 
     #--------------------------
-    
+
 a = [1,2,3,4,5,1]
 for i in a:
     if i == 1:
         count +=1
 
 print(count) # ya count karega ik value kitni baar repeat hoyi ha
+
+
+
+    # Instagram User Record
+    
+user = {
+    "username": "ayan123",
+    "followers": 500,
+    "following": 200,
+    "verified": False
+}
+
+print(user["followers"])
