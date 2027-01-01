@@ -175,7 +175,7 @@ print(count) # ya count karega ik value kitni baar repeat hoyi ha
 
 
     # Instagram User Record
-    
+
 user = {
     "username": "ayan123",
     "followers": 500,
@@ -184,3 +184,7 @@ user = {
 }
 
 print(user["followers"])
+
+
+ 
+
