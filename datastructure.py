@@ -147,3 +147,27 @@ d[76] = 700  # new create karna
 
 del d[20] # delete karna
 print(d)
+
+
+d = {10:20,20:10}
+for i in d:
+    print(i) # y key print karega
+    print(d[i]) # y value print karega
+
+
+d1 = {10:20,20:10}
+d2 = {30:40,40:30}
+
+for i in d2:
+    d1[i] = d2[i]   # ya bhi method h 2 dictionry merge k lia
+
+print(d1)
+
+    #--------------------------
+    
+a = [1,2,3,4,5,1]
+for i in a:
+    if i == 1:
+        count +=1
+
+print(count) # ya count karega ik value kitni baar repeat hoyi ha
