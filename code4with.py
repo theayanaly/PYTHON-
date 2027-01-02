@@ -43,6 +43,7 @@ if a%2 == 0:
     print("even number")
 else:
     print("odd number")
+    
 
     #age and name
 
@@ -58,9 +59,11 @@ elif age < 18:
 else:
     print(f"{name} you are elible after 18")
 
+
+
      # Temprature Measurment
 
-temp = int(input("tell me your tempratre :- "))
+temp = int(input("tell me your temprature :- "))
 
 if temp < 0:
     print("Its so Cold")
@@ -74,4 +77,3 @@ elif temp >= 10 and temp <20:
 elif temp >= 20 and temp <30:
     print("pleasent")
 
-         

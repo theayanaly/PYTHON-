@@ -64,4 +64,4 @@ print( 12 > 2 and 1 > 2)  # Because both are not true thats why answer is false
 
 print(1 == 2 or 10 < 13 ) # Because oNE is true for "OR" operators
 
-print(not 12 == 12)
+print(not 12 == 12) # Both value are True but "NOT" can reverse into False

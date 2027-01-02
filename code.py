@@ -60,9 +60,6 @@ print(type(z))
 
 
 
-z=15
-if A >= 10:
-    print("A is greater than or equal to 10")   # agar A 10 se badi ya barabar hai to ye print hoga
 
 
 
